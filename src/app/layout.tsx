@@ -26,14 +26,14 @@ export default function RootLayout({
 }>) {
   return (
     <ClerkProvider>
-      <html lang='en'>
+      <html lang="en">
         <body
           className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         >
           <Header />
-          <main className='container'>
-            <div className='flex justify-center min-h-screen'>
-              <div className='mt-20'>{children}</div>
+          <main className="min-h-screen">
+            <div className="container mx-auto px-4 pt-20">
+              <div className="max-w-2xl mx-auto">{children}</div>
             </div>
           </main>
         </body>
